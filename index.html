@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A colorful browser-based Etch-a-Sketch built with JavaScript and Flexbox."
+    />
+    <title>Etch-a-Sketch</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <p class="eyebrow">The Odin Project</p>
+        <h1>Etch-a-Sketch</h1>
+        <p class="intro">Move your pointer across the board and watch every pass leave a deeper mark.</p>
+      </header>
+
+      <section class="sketch" aria-labelledby="sketch-heading">
+        <div class="sketch__toolbar">
+          <div>
+            <h2 id="sketch-heading">Drawing board</h2>
+            <p class="sketch__size"><span id="grid-size">16 × 16</span> pixels</p>
+          </div>
+          <div class="sketch__actions">
+            <button id="clear-button" class="button button--quiet" type="button">Clear drawing</button>
+            <button id="resize-button" class="button button--primary" type="button">New grid</button>
+          </div>
+        </div>
+
+        <div class="frame">
+          <div
+            id="grid"
+            class="grid"
+            role="img"
+            aria-label="Interactive 16 by 16 drawing grid"
+          ></div>
+        </div>
+
+        <div class="sketch__hint" aria-hidden="true">
+          <span class="hint-dot"></span>
+          <p>Each pass adds a random color and 10% more darkness.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Built for curious hands and happy accidents.</p>
+    </footer>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
